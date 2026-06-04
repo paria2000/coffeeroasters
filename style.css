@@ -1,0 +1,265 @@
+header {
+  position: fixed;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 32px;
+  padding-bottom: 40px;
+  background-color: #fdfcf9;
+
+  margin-bottom: 300px;
+  width: 85.6%;
+}
+header img {
+  width: 205px;
+  height: 26px;
+}
+
+ul {
+  display: flex;
+  justify-content: space-between;
+  list-style: none;
+  gap: 20px;
+}
+a {
+  color: rgb(123, 120, 120);
+  font-weight: bold;
+  font-size: 15px;
+  text-decoration: none;
+}
+
+a:hover {
+  color: black;
+}
+body {
+  padding: 0 110px 0 110px;
+}
+
+h1,
+h2,
+button,
+h3,
+span,
+h4 {
+  font-family: "Fraunces", serif;
+  font-weight: 900;
+}
+
+.first-section {
+  background: url(image-hero-coffeepress.jpg);
+  background-size: cover;
+  height: 500px;
+  border-radius: 8px;
+  padding-left: 60px;
+  padding-top: 250px;
+}
+.first-section h1 {
+  color: white;
+  width: 329px;
+  height: 96px;
+  font-size: 48px;
+  line-height: 48px;
+  padding-top: 40px;
+}
+.first-section p {
+  color: #fefcf7;
+  line-height: 25px;
+  font-family: "Barlow";
+  font-style: normal;
+}
+.first-section div {
+  margin-top: 30px;
+}
+button {
+  height: 56px;
+  width: 217px;
+  border-radius: 6px;
+  background-color: #0e8784;
+  color: #fefcf7;
+  font-size: 18px;
+  margin-top: 40px;
+  font-weight: bold;
+}
+
+.coffee-container {
+  display: flex;
+  justify-content: center;
+  align-content: center;
+  gap: 40px;
+  padding-left: 50px;
+  margin-top: 330px;
+}
+
+.coffee-container div {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 240px;
+  height: 350px;
+  margin-bottom: 180px;
+  line-height: 30px;
+  line-break: normal;
+}
+
+.coffee-container img {
+  height: 2900px;
+  width: 280px;
+}
+
+.coffee-container h3 {
+  font-size: 30px;
+  font-weight: bold;
+  font-family: "Fraunces", serif;
+}
+
+.card-container {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 150px;
+  height: 500px;
+  padding-bottom: 80px;
+  background-color: rgb(53, 54, 64);
+  color: #fdfcf9;
+  border-radius: 8px;
+}
+.card-container h2 {
+  font-size: 40px;
+  color: #fefcf7;
+  margin-top: 64px;
+  margin-bottom: 24px;
+}
+
+.card-container p {
+  margin-top: 10px;
+  line-height: 27px;
+  font-size: 17px;
+}
+.card-container ul {
+  display: flex;
+  justify-content: space-between;
+  gap: 35px;
+  position: absolute;
+  bottom: -80px;
+}
+
+.card-container li {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: #0e8784;
+  width: 350px;
+  height: 352px;
+  gap: 40px;
+  border-radius: 8px;
+  flex-direction: column;
+}
+.card-child {
+  margin-top: 70px;
+  gap: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.card-child p {
+  text-align: center;
+  width: 255px;
+}
+.card-child img {
+  width: 70px;
+  height: 70px;
+}
+.card-child h3 {
+  font-size: 28px;
+}
+
+.steps-container {
+  margin-top: 200px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 30px;
+  padding-left: 10px;
+}
+.steps-container h3 {
+  align-items: center;
+}
+.step {
+  width: 400px;
+  height: 400px;
+}
+
+.step span {
+  font-weight: 900;
+  font-size: 72px;
+  line-height: 72px;
+  font-family: "Fraunces", serif;
+  color: #fdd6ba;
+}
+.step h4 {
+  width: 203px;
+  height: 70px;
+  text-align: left;
+  font-size: 40px;
+  line-height: 30px;
+  color: #333d4b;
+  margin-top: 24px;
+  margin-bottom: 24px;
+}
+.step p {
+  width: 370px;
+  font-size: 17px;
+}
+.steps-container button {
+  margin-top: -40px;
+  margin-right: 1040px;
+}
+
+.steps-container ul {
+  display: flex;
+  justify-content: center;
+}
+
+.steps-container h3 {
+  margin-top: 100px;
+  text-align: left;
+  margin-bottom: 50px;
+  font-weight: 900;
+  font-size: 35px;
+  line-height: 32px;
+  color: #83888f;
+  padding-right: 1050px;
+}
+
+footer {
+  display: flex;
+  justify-content: space-between;
+  height: 100px;
+  background-color: #333d4b;
+  margin-top: 200px;
+  align-items: center;
+  margin-bottom: 100px;
+}
+footer > ul {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+  gap: 20px;
+}
+.icons {
+  display: flex;
+  justify-self: end;
+  align-items: center;
+  margin-right: 50px;
+}
+.icons li:hover {
+  background: aquamarine;
+  border-color: #fdd6ba;
+}
+#last-logo {
+  margin-left: 50px;
+  width: 200px;
+  height: 30px;
+  background-color: #fefcf7;
+}
